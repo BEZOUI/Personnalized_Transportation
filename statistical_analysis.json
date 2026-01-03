@@ -1,0 +1,15 @@
+{
+  "wilcoxon": {
+    "test": "Wilcoxon Signed-Rank",
+    "statistic": 0.0,
+    "p_value": 1.8189894035458565e-12,
+    "significant": true,
+    "interpretation": "Reject H0"
+  },
+  "cohens_d": 0.2738687499966201,
+  "cohens_interpretation": "Small",
+  "nsga2_mean": 72.38643767117458,
+  "nsga2_std": 63.68444766742015,
+  "nsga3_mean": 56.281965553115846,
+  "nsga3_std": 51.83751337746715
+}

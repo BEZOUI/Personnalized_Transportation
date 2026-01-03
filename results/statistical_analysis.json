@@ -1,0 +1,19 @@
+{
+  "wilcoxon": {
+    "test": "Wilcoxon Signed-Rank",
+    "statistic": 0.0,
+    "p_value": 6.083559849691439e-51,
+    "significant": true,
+    "interpretation": "Reject H0"
+  },
+  "cohens_d": 1.8137500936132922,
+  "cohens_interpretation": "Large",
+  "raw_nsga2_mean": 7045.851183281496,
+  "raw_nsga2_std": 8248.541062361257,
+  "raw_nsga3_mean": 6105.258077017713,
+  "raw_nsga3_std": 7427.4744223234675,
+  "norm_nsga2_mean": 0.9368137681681358,
+  "norm_nsga2_std": 0.09452031607946547,
+  "norm_nsga3_mean": 0.6630696181258369,
+  "norm_nsga3_std": 0.19097660817690615
+}

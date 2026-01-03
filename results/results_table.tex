@@ -1,0 +1,24 @@
+
+\begin{table}[htbp]
+\centering
+\caption{Statistical Comparison of NSGA-II and NSGA-III (Normalized)}
+\label{tab:algorithm_comparison}
+\begin{tabular}{lcc}
+\toprule
+\textbf{Metric} & \textbf{NSGA-II} & \textbf{NSGA-III} \\
+\midrule
+\multicolumn{3}{l}{\textit{Raw Hypervolume}} \\
+Mean & 7045.85 & 6105.26 \\
+Std. Dev & 8248.54 & 7427.47 \\
+\midrule
+\multicolumn{3}{l}{\textit{Normalized Hypervolume (Ratio to Best)}} \\
+Mean & \textbf{0.9368} & 0.6631 \\
+Std. Dev & 0.0945 & 0.1910 \\
+\midrule
+\multicolumn{3}{l}{\textbf{Statistical Tests (on Normalized Data)}} \\
+Wilcoxon p-value & \multicolumn{2}{c}{6.08e-51} \\
+Significance & \multicolumn{2}{c}{Reject H0} \\
+Cohen's d & \multicolumn{2}{c}{1.814 (Large)} \\
+\bottomrule
+\end{tabular}
+\end{table}
